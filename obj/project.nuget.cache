@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "9Iqzk0YMZSk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nikes\\source\\repos\\Week3\\Week3\\Week3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nikes\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\9.0.10\\microsoft.dotnet.ilcompiler.9.0.10.nupkg.sha512",
+    "C:\\Users\\nikes\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.10\\microsoft.net.illink.tasks.9.0.10.nupkg.sha512",
+    "C:\\Users\\nikes\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\9.0.10\\runtime.win-x64.microsoft.dotnet.ilcompiler.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
